@@ -1,0 +1,23 @@
+# Local builds; only the current portable binary in dist is published.
+*.exe
+!dist/*.exe
+*.zip
+*.pdb
+
+# Reports and registry backups may contain machine-specific data.
+*.csv
+*.reg
+*.log.txt
+test-results.txt
+registry-test-results.txt
+startup-error.txt
+ui-*.png
+test-fixtures-*/
+MusicCleaner-TEST-*/
+
+# Editor and OS files.
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini
